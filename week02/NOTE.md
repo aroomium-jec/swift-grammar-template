@@ -1,7 +1,7 @@
 # week02 Optional
 
-> **氏名：** （自分の名前）
-> **最終更新：** YYYY-MM-DD
+> **氏名：** 吉田　香
+> **最終更新：** 2026-11-**
 > **AI利用レベル：** 演習は 2（生成コード可・4点セット必須）
 > **リファレンス：** swift-grammar-code の `reference/02_optional.md`
 
