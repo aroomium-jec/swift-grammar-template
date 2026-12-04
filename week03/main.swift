@@ -144,7 +144,7 @@ print(describe(name: "鈴木"))
 
 func describe2(name: String) -> String {
     if let score = scoreOf[name] {
-        return "\(name)は　\(score) 点です"
+        return "\(name)は \(score) 点です"
     } else {
         return "\(name)は名簿にありません"
     }
