@@ -94,3 +94,48 @@ func group(score: Int) -> String {
 }
 
 print(group(score: 72))
+
+// funcとif let の組み合わせ
+// STEP1:
+func findScore(name: String) -> Int? {
+    return scoreOf[name]
+}
+
+// STEP2:
+let guest = "鈴木"
+if let score = findScore(name: guest) {
+    print("\(guest)は\(score)です")
+} else {
+    print("\(guest)は名簿にありません")
+}
+
+// STEP3: ??
+// 辞書から見つからなかった場合0を返す
+let guestPoint = findScore(name: guest) ?? 0
+print(guestPoint)
+
+let nameOf: [Int: String] = [
+    1: "電子太郎",
+    2: "電子花子",
+    3: "山田太郎"
+]
+
+func findName(number: Int) -> String? {
+    return nameOf[number];
+}
+print(findName(number: 2) ?? "いません")
+
+if let found = findName(number: 9) {
+    print("9番は\(found)です")
+} else {
+    print("9番はいません")
+}
+
+func describe(name: String) -> String {
+    guard let score = scoreOf[name] else {
+        return "\(name)は名簿にありません"
+    }
+    return "\(name)は\(score) 点です"
+}
+
+print(describe(name: "山田一郎"))
