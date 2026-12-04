@@ -135,7 +135,28 @@ func describe(name: String) -> String {
     guard let score = scoreOf[name] else {
         return "\(name)は名簿にありません"
     }
-    return "\(name)は\(score) 点です"
+    return "\(name)は \(score) 点です"
 }
 
 print(describe(name: "山田一郎"))
+print(describe(name: "鈴木"))
+
+
+func describe2(name: String) -> String {
+    if let score = scoreOf[name] {
+        return "\(name)は　\(score) 点です"
+    } else {
+        return "\(name)は名簿にありません"
+    }
+}
+
+// 練習2
+func callName(number: Int) -> String {
+    guard let found = nameOf[number] else {
+        return "\(number)番はいません"
+    }
+    return "\(number)番は \(found)です"
+}
+
+print(callName(number: 3)) // 3番は 山田太郎です
+print(callName(number: 9)) // 9番はいません
