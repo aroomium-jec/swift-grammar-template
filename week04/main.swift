@@ -23,3 +23,18 @@ let isSwift6 = false
 check("Swift 6 の言語モード", isSwift6)
 
 // MARK: - ここから下に、授業で打つコードを足していきます
+
+// STEP1:
+let record = (name: "電子太郎", score: 82)
+print(record.name)
+print(record.score)
+
+// STEP2:
+struct Student {
+    var name: String
+    var score: Int
+}
+
+// STEP3:
+let taro = Student(name: "電子太郎", score: 82)
+print("\(taro.name)は \(taro.score) 点です。")
