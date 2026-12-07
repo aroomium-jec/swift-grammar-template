@@ -38,3 +38,40 @@ struct Student {
 // STEP3:
 let taro = Student(name: "電子太郎", score: 82)
 print("\(taro.name)は \(taro.score) 点です。")
+
+// STEP4:
+let students = [
+    Student(name: "電子花子", score: 55),
+    Student(name: "山田一郎", score: 91),
+]
+
+for student in students {
+    print("\(student.name)は \(student.score) 点です。")
+}
+
+// 練習1
+struct Subject {
+    var title: String
+    var hours: Int
+}
+
+let grammer = Subject(title: "Swift", hours: 120)
+print(grammer.title)
+
+// 練習2
+struct Item {
+    var name: String
+    var price: Int
+}
+
+let pen = Item(name: "ボールペン", price: 120)
+print("\(pen.name)は \(pen.price) 円です")
+
+// 練習3
+struct Book {
+    var title: String
+    var pages: Int
+}
+
+let book = Book(title: "Swift入門", pages: 320)
+print("\(book.title)は \(book.pages) ページです")
